@@ -224,3 +224,56 @@ body.page-dashboard .demoSection .note{font-size:12px}
 body.page-dashboard{display:flex;flex-direction:column}
 body.page-dashboard>.demoSection{order:1}
 body.page-dashboard>.footer{order:2}
+
+
+/* Prototype label, readable sizes and one colour family */
+.protoBar{background:#f3dcb8;color:#3d2a0e;font-size:14px;line-height:1.5;padding:9px 0}
+.protoBar strong{margin-right:6px}
+.topline{font-size:13px}
+.brand small{font-size:10px}
+.btn,.navright .btn{font-size:14px}
+.btn.primary,.btn.primary:hover{color:#fff}
+.navlinks{font-size:14px}
+.lang{font-size:14px}
+.eyebrow,.kicker{font-size:12px;letter-spacing:.12em}
+.kicker{color:#1c6b5d}
+.heroText,.subHero p,.head p{font-size:17px}
+.proof{font-size:14px}
+.glass small,.cardTop,.guide small,.step small,.contactLine b{font-size:12px;letter-spacing:.08em}
+.cardTop{color:#5b706b}
+.glass p,.trustItem span,.tick span{font-size:14px}
+.trustItem b,.tick b{font-size:15px}
+.visaCard p,.guide p,.step p,.faqA,.contactPanel p{font-size:15px;line-height:1.7}
+.textLink{border:0;background:none;padding:10px 0;font-size:14px;cursor:pointer}
+.guide button{font-size:14px;padding:10px 0}
+.guide .note,.note,.consent{font-size:13px;color:#566b66}
+.footer p,.footer a{font-size:14px}
+.footBottom,.disclaimer{font-size:13px;color:#b4c6be}
+.chip,.status{font-size:12px}
+.subHero{background:radial-gradient(ellipse at 85% 20%,#5eb49b3d,transparent 34%),linear-gradient(115deg,#0b2423,#153c38 65%,#20554d)}
+.subHero:after{background:linear-gradient(90deg,#0b2423ee,#0b242366),url("https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1500&q=80") center 48%/cover}
+.subHero .eyebrow{color:#a9ddcb}
+.seal{color:#2b1a08}
+.dashToolbar button{background:#153d39}
+.kanban{grid-template-columns:repeat(4,1fr)}
+.kanCard{display:block;width:100%;text-align:left;font-size:14px;color:inherit}
+.kanCard small,.kanCol h4{font-size:13px}
+.kanCol h4{font-size:15px}
+.dashboard .metric small,body.page-dashboard .demoSection .dashTable td{font-size:14px}
+body.page-dashboard .demoSection .dashTable th,body.page-dashboard .demoSection .demoTag{font-size:12px}
+body.page-dashboard .demoSection .dashToolbar input,body.page-dashboard .demoSection .dashToolbar select,body.page-dashboard .demoSection .dashToolbar button,body.page-dashboard .demoSection .note,.rowAction{font-size:14px}
+.rowAction{min-height:40px}
+#faq{scroll-margin-top:90px}
+@media(max-width:900px){.kanban{grid-template-columns:1fr 1fr}}
+@media(min-width:701px) and (max-width:1100px){.navlinks{gap:14px;font-size:13px}.navright .btn{display:none}.brand small{display:none}}
+@media(max-width:700px){
+ .navlinks a{font-size:16px}.lang{font-size:16px;min-height:44px}.hamb{min-width:44px;min-height:44px}
+ .field input,.field select,.field textarea,.search,.modalContent input,.modalContent select,.dashToolbar input,.dashToolbar select{font-size:16px!important}
+ .topline .wrap>span:first-child{display:none}
+}
+@media(max-width:560px){.kanban{grid-template-columns:1fr}}
+/* The card's decorative layers sat on top of its button and blocked clicks */
+.visaCard:before,.visaCard:after,.hero:before{pointer-events:none}
+.head h2,.subHero h1{text-wrap:balance}
+.editorialImg{background-image:url("https://images.unsplash.com/photo-1560969184-10fe8719e047?auto=format&fit=crop&w=1200&q=85")}
+@media(min-width:701px) and (max-width:900px){.glass.one{top:0}.glass.two{bottom:0}}
