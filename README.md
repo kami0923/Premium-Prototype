@@ -1,7 +1,9 @@
-# SFSB Group — Premium Germany Visa Consultancy Prototype
+# SFSB Group: Germany visa consultancy prototype
+
+**Status: front-end prototype.** This is a design for a website, not a live service. No server, login or database is connected, the visa content is a draft, and every dashboard record is fictional.
 
 ## Design direction
-This version restores the earlier preferred visual identity: midnight navy, crisp white, electric-blue accents, subtle German tricolour detail, premium glass-style floating cards, and the original Germany city photography.
+This version restores the earlier preferred visual identity: deep green, crisp white, copper accents, subtle German tricolour detail, premium glass-style floating cards, and the original Germany city photography.
 
 ## Separate pages
 - `index.html` — Homepage
@@ -10,19 +12,19 @@ This version restores the earlier preferred visual identity: midnight navy, cris
 - `process.html` — How it works
 - `guides.html` — Visa guides and FAQs
 - `contact.html` — Contact and enquiry
-- `dashboard.html` — Separate consultant dashboard (footer link only)
+- `dashboard.html` — Separate consultant dashboard demo (footer link only)
 
 ## Preview
 Keep the `assets` folder beside all HTML files. Open `index.html` in a browser. The Google Fonts and Unsplash images load from the internet.
 
 ## Demo functionality
 - Responsive mobile navigation
-- English, German and Spanish language selector
+- English, German and Spanish language selector (guide and FAQ text is English only)
 - Visa guide modal previews
 - Four-step enquiry modal
 - Contact form creates a WhatsApp handoff
 - FAQ interactions and search
-- Separate dashboard with editable sample leads and demo Kanban/table views
+- Separate dashboard with editable sample leads and demo Kanban/table views, with totals counted from those records
 - Scroll reveal and hover animations
 
 ## Production checklist
